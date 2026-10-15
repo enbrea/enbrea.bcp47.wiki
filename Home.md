@@ -31,6 +31,8 @@ Or add the package reference directly to your project file:
 </ItemGroup>
 ```
 
+Replace `x.y.z` with the desired package version.
+
 For registry-aware validation and registry metadata, install the [IANA package](https://www.nuget.org/packages/Enbrea.Bcp47.Iana) instead:
 
 ```bash
