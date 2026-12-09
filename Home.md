@@ -7,7 +7,7 @@ The repository contains two packages:
 + `Enbrea.Bcp47` provides registry-independent BCP 47 support based on [RFC 5646](https://www.rfc-editor.org/rfc/rfc5646) and [RFC 4647](https://www.rfc-editor.org/rfc/rfc4647)
 + `Enbrea.Bcp47.Iana` adds validation and metadata based on a bundled snapshot of the [IANA Language Subtag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
 
-Both packages support `.NET 10`, `.NET 9` and `.NET 8`.
+Both packages support `.NET 11` and `.NET 10`.
 
 ## Installation
 
